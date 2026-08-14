@@ -127,3 +127,6 @@ debug_*
 logs/
 plot_iter.py
 *.svg
+
+# Local sandbox Minecraft server (binary jar + generated world/logs, not source)
+mc_server/
